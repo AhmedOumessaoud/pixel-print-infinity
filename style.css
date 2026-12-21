@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+﻿@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 :root {
   --navy: #062653;
   --deep: #031b3b;
@@ -3221,7 +3221,7 @@ header .menu-button {
   box-shadow: 0 3px 6px #05295b33;
 }
 .quote-builder .choice-grid input:checked + span::before {
-  content: "✓";
+  content: "âœ“";
   position: absolute;
   left: 7px;
   top: 6px;
@@ -4086,5 +4086,214 @@ header .brand::after {
   }
   .language-options {
     top: 74px;
+  }
+}
+
+/* Arabic typography and bidirectional layout. */
+@font-face {
+  font-family: "Tajawal";
+  src: url("assets/fonts/tajawal-regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tajawal";
+  src: url("assets/fonts/tajawal-bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+}
+:root[lang="ar"] body,
+:root[lang="ar"] .hero h1,
+:root[lang="ar"] .product-info p,
+:root[lang="ar"] .product-info .button,
+.language-options button[lang="ar"] span {
+  font-family: "Tajawal", Arial, sans-serif;
+}
+:root[lang="ar"] body {
+  line-height: 1.7;
+}
+:root[lang="ar"] :is(h1, h2, h3, .button, .pricing-heading strong) {
+  letter-spacing: 0;
+  font-style: normal;
+}
+:root[lang="ar"] :is(h2, h3) {
+  line-height: 1.45;
+}
+:root[lang="ar"] .hero h1 {
+  line-height: 1.35;
+}
+:root[lang="ar"] .hero .intro {
+  line-height: 1.65;
+}
+:root[lang="ar"] .pricing-heading h2 {
+  font-style: normal;
+  line-height: 1.4;
+}
+:root[lang="ar"] .pricing-heading strong {
+  transform: none;
+  line-height: 1.55;
+}
+:root[lang="ar"] .quote-config-title {
+  line-height: 1.5;
+}
+:root[lang="ar"] .quote-config-title em {
+  font-style: normal;
+}
+:root[lang="ar"] .quote-builder :is(label, legend) {
+  line-height: 1.6;
+}
+:root[lang="ar"] .quote-builder legend > svg {
+  margin-right: 0;
+  margin-left: 6px;
+}
+:root[lang="ar"] .quote-builder .choice-grid span {
+  line-height: 1.5;
+}
+:root[lang="ar"] .quote-builder .choice-grid input:checked + span::before {
+  left: auto;
+  right: 6px;
+}
+:root[lang="ar"] .quantities span {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-variant-numeric: tabular-nums;
+}
+:root[lang="ar"] .quantities small {
+  direction: rtl;
+}
+:root[lang="ar"] .quote-advisor small {
+  color: #fff;
+  opacity: 1;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+:root[lang="ar"]
+  :is(
+    a[href^="tel:"],
+    a[href^="mailto:"],
+    .contact-card-top p,
+    #dialog-contacts small
+  ) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+:root[lang="ar"] .summary-row > span {
+  text-align: right;
+}
+:root[lang="ar"] .summary-row strong {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+:root[lang="ar"] .footer-order-steps {
+  direction: rtl;
+}
+:root[lang="ar"] .footer-step-connector {
+  left: auto;
+  right: calc(100% + 27px);
+  transform: rotate(180deg);
+}
+:root[lang="ar"] .footer-order-steps h3 {
+  line-height: 1.5;
+}
+@media (max-width: 760px) {
+  :root[lang="ar"] .hero-copy {
+    width: 43%;
+    padding-top: 18px;
+  }
+  :root[lang="ar"] .hero h1 {
+    font-size: clamp(1.2rem, 4.7vw, 2.1rem);
+    line-height: 1.3;
+  }
+  :root[lang="ar"] .hero .intro {
+    font-size: clamp(0.7rem, 2.5vw, 1.05rem);
+    line-height: 1.55;
+    margin-bottom: 12px;
+  }
+  :root[lang="ar"] .hero-visual {
+    width: 64%;
+  }
+  :root[lang="ar"] .hero .button {
+    font-size: clamp(0.65rem, 2.35vw, 0.98rem);
+    padding-inline: 9px;
+  }
+  :root[lang="ar"] .product-card {
+    min-height: clamp(132px, 29vw, 205px);
+  }
+  :root[lang="ar"] .product-info {
+    padding: 7px 4px;
+  }
+  :root[lang="ar"] .product-info h3 {
+    font-size: clamp(0.75rem, 2.85vw, 1.15rem);
+    line-height: 1.4;
+  }
+  :root[lang="ar"] .product-info p {
+    font-size: clamp(0.65rem, 2.3vw, 0.95rem);
+    line-height: 1.45;
+  }
+  :root[lang="ar"] .product-info .button {
+    font-size: clamp(0.62rem, 2.2vw, 0.85rem);
+    line-height: 1.45;
+    min-height: 30px;
+  }
+  :root[lang="ar"] .quote-builder .summary-row {
+    align-items: start;
+    font-size: 0.9rem;
+  }
+  :root[lang="ar"] .quote-builder .summary-row strong {
+    font-size: 0.95rem;
+  }
+  :root[lang="ar"] .quote-builder .total > span {
+    font-size: 1.15rem;
+  }
+  :root[lang="ar"] .quote-builder .total > strong {
+    font-size: 1.5rem;
+  }
+  :root[lang="ar"] .quote-advisor {
+    min-height: 76px;
+    line-height: 1.5;
+  }
+  :root[lang="ar"] .footer-values h3 {
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 760px) {
+  :root[lang="ar"] .footer-step-connector {
+    right: calc(100% + 4px);
+  }
+}
+
+/* Arabic hero: copy on the right, product artwork on the left. */
+:root[lang="ar"] .hero-copy {
+  margin-left: auto;
+  margin-right: 0;
+}
+:root[lang="ar"] .hero-visual {
+  right: auto;
+  left: -30px;
+}
+:root[lang="ar"] .hero-visual img {
+  object-position: left bottom;
+}
+:root[lang="ar"] .hero {
+  background:
+    radial-gradient(
+      ellipse at 19% 18%,
+      #91bce2 0,
+      #2c75ad 29%,
+      transparent 64%
+    ),
+    #032e62 url("assets/bg-navy-hd.webp") center / cover no-repeat;
+}
+@media (max-width: 1100px) {
+  :root[lang="ar"] .hero-visual {
+    left: -20px;
+  }
+}
+@media (max-width: 760px) {
+  :root[lang="ar"] .hero-visual {
+    left: -14px;
   }
 }
