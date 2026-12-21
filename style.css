@@ -3893,3 +3893,198 @@ header .menu-button {
     overflow-y: auto;
   }
 }
+
+.social-tiktok {
+  background: #080808;
+}
+.social-tiktok svg {
+  filter: drop-shadow(-1px -1px 0 #25f4ee) drop-shadow(1px 1px 0 #fe2c55);
+}
+
+/* Keep the header divider below controls and icons at a readable fixed size. */
+header {
+  border-bottom: 3px solid #f1cb65;
+}
+.header-inner::after,
+header .brand::after {
+  display: none;
+}
+.header-actions {
+  flex-shrink: 0;
+  align-items: center;
+}
+.header-actions .icon-button,
+.header-actions .icon-button:not(.green) {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  border: 2px solid #ffffffc9;
+  border-radius: 50%;
+  background: #fff;
+  color: #052653;
+}
+.header-actions .icon-button.green {
+  background: #078b43;
+  color: #fff;
+}
+.header-actions .icon-button svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+  stroke: none;
+}
+.header-actions .menu-button {
+  flex-shrink: 0;
+}
+@media (min-width: 851px) and (max-width: 1100px) {
+  .header-actions .icon-button,
+  .header-actions .icon-button:not(.green) {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 6px;
+  }
+  .header-actions .icon-button svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+@media (max-width: 850px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    width: 100%;
+    min-height: 82px;
+    gap: 14px;
+    padding: 8px 14px;
+  }
+  header .brand {
+    width: min(100%, 320px);
+    min-width: 0;
+    padding: 0;
+  }
+  .header-actions {
+    display: flex;
+    width: auto;
+    flex: initial;
+    gap: 9px;
+    padding: 0;
+    justify-content: flex-end;
+  }
+  header nav {
+    grid-column: 1 / -1;
+    top: 100%;
+  }
+  .header-actions .icon-button,
+  .header-actions .icon-button:not(.green) {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .header-actions .icon-button svg {
+    width: 23px;
+    height: 23px;
+  }
+  .language-trigger {
+    min-height: 40px;
+  }
+}
+@media (max-width: 600px) {
+  .header-inner {
+    min-height: 75px;
+    gap: 10px;
+    padding: 9px 10px;
+  }
+  header .brand {
+    width: 100%;
+  }
+  .header-actions {
+    gap: 7px;
+  }
+  .header-actions .icon-button,
+  .header-actions .icon-button:not(.green) {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 6px;
+  }
+  .header-actions .icon-button svg {
+    width: 21px;
+    height: 21px;
+  }
+  .language-trigger {
+    min-height: 36px;
+    padding: 7px 6px;
+    gap: 4px;
+    font-size: 0.75rem;
+  }
+  .language-trigger img {
+    width: 20px;
+    height: 14px;
+  }
+  .language-chevron {
+    width: 9px;
+    height: 9px;
+  }
+  header .menu-button {
+    padding: 4px;
+  }
+  .menu-button span {
+    width: 21px;
+  }
+  .language-options {
+    top: 80px;
+  }
+}
+@media (max-width: 350px) {
+  .header-inner {
+    padding-inline: 8px;
+    gap: 8px;
+    min-height: 69px;
+  }
+  .header-actions {
+    gap: 5px;
+  }
+  .header-actions .icon-button,
+  .header-actions .icon-button:not(.green) {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 5px;
+  }
+  .header-actions .icon-button svg {
+    width: 19px;
+    height: 19px;
+  }
+  .language-trigger {
+    min-height: 32px;
+    font-size: 0.68rem;
+    padding-inline: 5px;
+    gap: 3px;
+  }
+  .language-trigger img {
+    width: 18px;
+    height: 13px;
+  }
+  .language-chevron {
+    width: 8px;
+    height: 8px;
+  }
+  .menu-button span {
+    width: 18px;
+  }
+  .language-options {
+    top: 74px;
+  }
+}

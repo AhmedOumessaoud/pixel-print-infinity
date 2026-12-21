@@ -235,6 +235,16 @@
         <path d="m2 11 6-6 5 2 5-2 12 9-5 10-5 3-10-5-5-6-3-5Z" />
         <path d="m13 7-5 6 4 3 6-5 10 8M14 19l6 5m-2-8 7 5" />
       </symbol>
+      <symbol
+        id="i-tiktok"
+        viewBox="0 0 16 16"
+        fill="currentColor"
+        stroke="none"
+      >
+        <path
+          d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"
+        />
+      </symbol>
     </svg>
     <header>
       <div class="container header-inner">
@@ -330,13 +340,17 @@
             data-contact
             aria-label="Choisir un contact WhatsApp"
           >
-            <svg><use href="#i-wa" /></svg></button
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <use href="#i-wa" />
+            </svg></button
           ><button
             class="icon-button"
             data-contact="call"
             aria-label="Choisir un contact à appeler"
           >
-            <svg><use href="#i-phone" /></svg></button
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <use href="#i-phone" />
+            </svg></button
           ><button
             class="menu-button"
             aria-label="Ouvrir le menu"
@@ -797,6 +811,17 @@
                   aria-label="LinkedIn"
                   ><svg aria-hidden="true"><use href="#i-linkedin" /></svg
                 ></span>
+              </li>
+              <li>
+                <a
+                  class="social-brand social-tiktok"
+                  href="https://www.tiktok.com/@pixelprintinfinity"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PIXEL PRINT INFINITY sur TikTok (nouvel onglet)"
+                >
+                  <svg aria-hidden="true"><use href="#i-tiktok" /></svg>
+                </a>
               </li>
             </ul>
             <span class="footer-follow-label">Suivez-nous</span>
