@@ -4297,3 +4297,24 @@ header .brand::after {
     left: -14px;
   }
 }
+
+/* Reserve a separate strip for the footer artwork below the contact content. */
+.footer-contact-band {
+  position: relative;
+  isolation: isolate;
+  padding-bottom: clamp(110px, 17vw, 190px);
+  background: #021731;
+}
+.footer-contact-band::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: clamp(85px, 14vw, 160px);
+  z-index: -1;
+  pointer-events: none;
+  background: url("assets/footer-complete.webp") center bottom / 100% 400%
+    no-repeat;
+}
+.footer-contact-band .container {
+  position: relative;
+}
