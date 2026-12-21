@@ -252,6 +252,79 @@
           ><a href="#contact">Contact</a>
         </nav>
         <div class="header-actions">
+          <div class="language-switcher" data-language-ui>
+            <button
+              class="language-trigger"
+              id="language-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="language-options"
+              aria-label="Choisir la langue : Français"
+            >
+              <img
+                id="current-language-flag"
+                src="assets/icons/flag-fr.svg"
+                width="30"
+                height="20"
+                alt=""
+              />
+              <span id="current-language-code">FR</span>
+              <svg
+                class="language-chevron"
+                aria-hidden="true"
+                viewBox="0 0 16 16"
+              >
+                <path d="m4 6 4 4 4-4" />
+              </svg>
+            </button>
+            <div
+              class="language-options"
+              id="language-options"
+              role="group"
+              aria-label="Choisir la langue"
+              hidden
+            >
+              <button
+                type="button"
+                data-language="ar"
+                aria-pressed="false"
+                lang="ar"
+              >
+                <img
+                  src="assets/icons/flag-ma.svg"
+                  width="38"
+                  height="26"
+                  alt=""
+                /><span>العربية</span><small>AR</small>
+              </button>
+              <button
+                type="button"
+                data-language="fr"
+                aria-pressed="true"
+                lang="fr"
+              >
+                <img
+                  src="assets/icons/flag-fr.svg"
+                  width="38"
+                  height="26"
+                  alt=""
+                /><span>Français</span><small>FR</small>
+              </button>
+              <button
+                type="button"
+                data-language="en"
+                aria-pressed="false"
+                lang="en"
+              >
+                <img
+                  src="assets/icons/flag-gb.svg"
+                  width="38"
+                  height="26"
+                  alt=""
+                /><span>English</span><small>EN</small>
+              </button>
+            </div>
+          </div>
           <button
             class="icon-button green"
             data-contact
@@ -282,7 +355,7 @@
       >
         <div class="container hero-grid">
           <div class="hero-copy">
-            <h1>
+            <h1 data-i18n-static>
               Donnez vie à<br />votre <span>image<br />de marque !</span>
             </h1>
             <div class="hero-gold-stroke" aria-hidden="true"></div>
@@ -663,9 +736,12 @@
       <div class="footer-contact-band">
         <div class="container">
           <address class="footer-info">
-            <div class="footer-info-item">
+            <div class="footer-info-item footer-info-address">
               <svg aria-hidden="true"><use href="#i-location" /></svg>
-              <div><strong>Adresse</strong><span>Maroc</span></div>
+              <div>
+                <strong>Adresse</strong>
+                <span>Zone industrielle Mly Rechid - Casablanca</span>
+              </div>
             </div>
             <div class="footer-info-item">
               <svg aria-hidden="true"><use href="#i-phone" /></svg>
